@@ -1,6 +1,6 @@
 # Google Trends Clinic Dashboard Methodology
 
-- Generated: 2026-11-23T19:09:04+00:00
+- Generated: 2026-11-24T11:26:10+00:00
 - Geography: TH / Thailand
 - Range: 2022-01-01 to 2026-11-24
 - Grain: weekly

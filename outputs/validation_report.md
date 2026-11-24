@@ -1,6 +1,6 @@
 # Google Trends Clinic Dashboard Validation
 
-- Generated: 2026-11-23T19:09:04+00:00
+- Generated: 2026-11-24T11:26:10+00:00
 - Requested range: 2022-01-01 to 2026-11-24
 - Refresh status: `fresh`
 - Fetch error: ``
@@ -9,7 +9,7 @@
 - Single-brand weekly series lengths: `[257]`
 - Comparison weekly series lengths: `[257]`
 - HTML exists: `True`
-- HTML size bytes: `919278`
+- HTML size bytes: `919883`
 - HTML embeds generated data: `True`
 
 ## Caveats
