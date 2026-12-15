@@ -1,15 +1,15 @@
 # Google Trends Clinic Dashboard Validation
 
-- Generated: 2026-12-12T15:05:08+00:00
-- Requested range: 2022-01-01 to 2026-12-12
+- Generated: 2026-12-15T03:26:11+00:00
+- Requested range: 2022-01-01 to 2026-12-15
 - Refresh status: `fresh`
 - Fetch error: ``
 - Geography: TH / Thailand
 - Canonical brand count: `17`
-- Single-brand weekly series lengths: `[259]`
-- Comparison weekly series lengths: `[259]`
+- Single-brand weekly series lengths: `[260]`
+- Comparison weekly series lengths: `[260]`
 - HTML exists: `True`
-- HTML size bytes: `926789`
+- HTML size bytes: `929377`
 - HTML embeds generated data: `True`
 
 ## Caveats
