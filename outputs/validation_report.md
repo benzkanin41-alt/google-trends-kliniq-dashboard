@@ -1,7 +1,7 @@
 # Google Trends Clinic Dashboard Validation
 
-- Generated: 2026-12-15T03:26:11+00:00
-- Requested range: 2022-01-01 to 2026-12-15
+- Generated: 2026-12-19T14:26:43+00:00
+- Requested range: 2022-01-01 to 2026-12-19
 - Refresh status: `fresh`
 - Fetch error: ``
 - Geography: TH / Thailand
@@ -9,7 +9,7 @@
 - Single-brand weekly series lengths: `[260]`
 - Comparison weekly series lengths: `[260]`
 - HTML exists: `True`
-- HTML size bytes: `929377`
+- HTML size bytes: `930215`
 - HTML embeds generated data: `True`
 
 ## Caveats
